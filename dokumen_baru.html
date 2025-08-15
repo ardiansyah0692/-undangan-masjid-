@@ -1,0 +1,131 @@
+Berikut file HTML undangan yang sudah siap diunggah ke GitHub Pages atau dibuka langsung di HP, lengkap dengan latar gambar, musik, dan tombol konfirmasi hadir/tidak hadir:
+
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Peresmian Masjid Utsman bin Affan</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        color: white;
+        text-align: center;
+        background: url('https://images.unsplash.com/photo-1588072432836-e10032774350') no-repeat center center/cover;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-attachment: fixed;
+        overflow-x: hidden;
+    }
+    .overlay {
+        background-color: rgba(0, 0, 0, 0.6);
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        z-index: 0;
+    }
+    .content {
+        position: relative;
+        z-index: 2;
+        padding: 20px;
+        max-width: 600px;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+    h1 {
+        font-size: 1.8em;
+        margin-bottom: 10px;
+    }
+    h2 {
+        font-size: 1.3em;
+        margin-bottom: 15px;
+    }
+    p {
+        font-size: 1em;
+        margin: 5px 0;
+    }
+    .agenda {
+        margin-top: 15px;
+        background: rgba(255,255,255,0.1);
+        padding: 10px;
+        border-radius: 10px;
+        display: inline-block;
+        text-align: left;
+    }
+    .agenda li {
+        margin-bottom: 5px;
+    }
+    .btn-group {
+        margin-top: 20px;
+        animation: fadeIn 2s ease-in-out;
+    }
+    .btn {
+        display: inline-block;
+        padding: 10px 15px;
+        margin: 5px;
+        border-radius: 8px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        transition: transform 0.2s ease, background-color 0.3s ease;
+    }
+    .btn:hover {
+        transform: scale(1.05);
+    }
+    .btn-hadir {
+        background-color: #28a745;
+    }
+    .btn-tidak {
+        background-color: #dc3545;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+<div class="overlay"></div>
+<div class="content">
+    <h1>UNDANGAN PERESMIAN</h1>
+    <h2>Masjid Utsman bin Affan <br> Dreamland Pavilion</h2>
+    <p><i>Assalamu’alaikum Warahmatullahi Wabarakatuh</i></p>
+    <p>Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada:</p>
+    <p><b>Hari/Tanggal:</b> Minggu, 17 Agustus 2025</p>
+    <p><b>Waktu:</b> 11.30 WIB s.d. selesai</p>
+    <p><b>Tempat:</b> Masjid Utsman bin Affan, Dreamland Pavilion</p>
+    
+    <div class="agenda">
+        <b>Agenda Kegiatan:</b>
+        <ol>
+            <li>Pembukaan</li>
+            <li>Sambutan Ketua Panitia dan Ketua Yayasan</li>
+            <li>Peresmian secara simbolis</li>
+            <li>Shalat Dzuhur berjamaah</li>
+        </ol>
+    </div>
+
+    <div class="btn-group">
+        <p>Konfirmasi Kehadiran:</p>
+        <a class="btn btn-hadir" href="https://wa.me/6281234567890?text=Assalamu'alaikum%2C%20saya%20akan%20HADIR%20pada%20acara%20peresmian%20Masjid%20Utsman%20bin%20Affan" target="_blank">✅ Hadir</a>
+        <a class="btn btn-tidak" href="https://wa.me/6281234567890?text=Assalamu'alaikum%2C%20mohon%20maaf%2C%20saya%20TIDAK%20dapat%20hadir%20pada%20acara%20peresmian%20Masjid%20Utsman%20bin%20Affan" target="_blank">❌ Tidak Hadir</a>
+    </div>
+    
+    <p style="margin-top:15px;"><i>Jazakumullahu Khairan Katsira</i></p>
+</div>
+
+<!-- Musik Latar -->
+<audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2023/03/20/audio_55f62c6e07.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
+```
+
+Kalau mau, saya bisa langsung siapkan ZIP siap upload ke GitHub Pages supaya link undangan online bisa langsung dipakai.
